@@ -40,6 +40,14 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VlZHNcQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
+[D:/Coding/FinalYearProject/FinalYearProject/Views/Seeds/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VlZHNcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Coding/FinalYearProject/FinalYearProject/Views/Seeds/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VlZHNcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
 [D:/Coding/FinalYearProject/FinalYearProject/Views/Seeds/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VlZHNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
